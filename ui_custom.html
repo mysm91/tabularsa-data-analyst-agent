@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="https://cdn.jsdelivr.net/npm/@pydantic/ai-chat-ui/dist/favicon.svg" />
+    <link rel="icon" type="image/png" sizes="32x32" href="https://cdn.jsdelivr.net/npm/@pydantic/ai-chat-ui/dist/favicon.png" />
+    <link rel="shortcut icon" href="https://cdn.jsdelivr.net/npm/@pydantic/ai-chat-ui/dist/favicon.ico" />
+    <link rel="apple-touch-icon" href="https://cdn.jsdelivr.net/npm/@pydantic/ai-chat-ui/dist/apple-touch-icon.png" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Pydantic AI</title>
+    <script type="module" crossorigin src="https://cdn.jsdelivr.net/npm/@pydantic/ai-chat-ui/dist/assets/index-CxnQFBRr.js"></script>
+    <link rel="stylesheet" crossorigin href="https://cdn.jsdelivr.net/npm/@pydantic/ai-chat-ui/dist/assets/index-BGxl8vM0.css">
+    <style>
+      /* Mixed Persian/English bidi fix: let each text block choose its own base
+         direction from its first strong character (the CSS equivalent of
+         dir="auto"). Scoped to chat content so app chrome is untouched, and
+         code/pre are excluded so SQL stays left-to-right. */
+      #root p,
+      #root li,
+      #root h1, #root h2, #root h3, #root h4, #root h5, #root h6,
+      #root blockquote,
+      #root td, #root th, #root dd, #root dt {
+        unicode-bidi: plaintext;
+        text-align: start;
+      }
+      /* The chat input (what the user is typing) and the sidebar conversation
+         titles are not markdown elements, so they need the same treatment. */
+      #root textarea,
+      #root input[type="text"],
+      #root [contenteditable="true"] {
+        unicode-bidi: plaintext;
+        text-align: start;
+      }
+      #root span.truncate {
+        unicode-bidi: plaintext;
+      }
+    </style>
+  </head>
+  <body>
+    <div id="root"></div>
+  </body>
+</html>

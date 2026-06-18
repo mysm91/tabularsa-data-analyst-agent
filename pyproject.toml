@@ -1,0 +1,29 @@
+[project]
+name = "tabularsa-data-analyst-agent"
+version = "1.0.0"
+description = "An AI data-analyst chat agent: natural-language questions to live SQL, with inline charts, cohort heatmaps, and Metabase dashboard generation (pydantic-ai + RAG)."
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "openai>=1.10.0",
+    "pydantic-ai>=1.0.0",
+    "fastapi>=0.110.0",
+    "uvicorn[standard]>=0.29.0",
+    "python-dotenv>=1.0.0",
+    "psycopg2-binary>=2.9.9",
+    "chromadb>=0.4.22",
+    "matplotlib>=3.9",
+    "numpy>=1.26",
+    "pandas>=2.0",
+    "requests>=2.31",
+    "arabic-reshaper>=3.0.1",
+    "python-bidi>=0.6.10",
+    "pytest>=7.4.0",
+]
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]
+python_files = ["test_*.py"]
+python_classes = ["Test*"]
+python_functions = ["test_*"]

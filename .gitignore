@@ -1,0 +1,26 @@
+# Secrets — NEVER commit
+.env
+.env.*
+!.env.example
+metabase/.env
+**/.mb_session
+
+# Generated chart images (served at /charts/)
+_charts/
+
+# Python / uv
+.venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+
+# Local caches
+.cache/
+
+# OS / editor
+.DS_Store
+*.swp
+.idea/
+.vscode/
